@@ -1,0 +1,1 @@
+Place the downloaded mysql-connector-j-<version>.jar file in this folder.
